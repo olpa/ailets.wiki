@@ -4,22 +4,7 @@
 - Self-assign yourself a ticket
 - Submit first MR within 72 hours
 
-
-## Technical stack
-
-WebAssembly, Rust, Python.
-
-At least one person is required for each role:
-
-- **Communicator**
-  - Turn individuals into a team
-  - Present the team and the results externally
-  - Find stakeholders, especially those who will build on top of the results
-- **Senior Rust developer**
-  - Review the code and suggest how to rewrite it in an ideomatic way
-- **OBS enthusiast**
-  - Using [Open Broadcaster Software](https://obsproject.com/) as an example, integrate ailets with external software
-
+Technical stack is WebAssembly, Rust, Python.
 
 ## Where to start
 
