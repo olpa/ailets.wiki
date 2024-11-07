@@ -6,6 +6,15 @@
 
 Technical stack is WebAssembly, Rust, Python.
 
+## Milestones
+
+- Have a Python-based command-line tool
+- Support all openai models in the command-line tool
+- Rewrite Python actors to the streaming interface
+- Write an orchestrator for streaming actors
+- Rewrite the actors in WebAssembly
+- Rewrite the orchestrator in WebAssembly
+
 ## Where to start
 
 After the initial decomposition of the project and grouping of the tickets, there are 5 groups:
