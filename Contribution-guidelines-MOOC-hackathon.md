@@ -1,33 +1,23 @@
-## TLDR
-
-- Go to <https://github.com/olpa/ailets/labels/key-result>
-- Self-assign yourself a ticket
-- Submit first MR within 72 hours
-
-Technical stack is WebAssembly, Rust, Python.
-
 ## Milestones
 
-- Have a Python-based command-line tool
-- Support all openai models in the command-line tool
-- Rewrite Python actors to the streaming interface
+- ~~Have a Python-based command-line tool~~
+- ~~Support openai models in the command-line tool~~
+- ~~Rewrite Python actors to the streaming interface~~
 - Write an orchestrator for streaming actors
-- Rewrite the actors in WebAssembly
-- Rewrite the orchestrator in WebAssembly
+- Rewrite the actors in rust/WebAssembly
+- Rewrite the orchestrator in rust/WebAssembly
 
-## Where to start
+## Next steps
 
-After the initial decomposition of the project and grouping of the tickets, there are 5 groups:
+I'm on the task "Write an orchestrator for streaming actors" as of 29 November 2024.
 
-- [e2e](https://github.com/olpa/ailets/labels/e2e): end-to-end tools that integrate all the other work
-- [playground](https://github.com/olpa/ailets/labels/playground): user interface for running and monitoring ailets
-- [extsys](https://github.com/olpa/ailets/labels/extsys): interfaces to external non-AI systems
-- [design](https://github.com/olpa/ailets/labels/design): investigate how to implement things
-- [actors](https://github.com/olpa/ailets/labels/actors): ailets themselves
+PLEASE HELP ME HERE: The step "Rewrite the actors in rust/WebAssembly" is independent, you can work on it without interference.
 
-I'd start with "e2e" because top-to-bottom is best for this project, and with "actors" to start with the essence as soon as possible. But this is not a strict requirement.
+Some links:
 
-Find a task that you like best, or suggest your own mini-project.
+- [gpt4o actors](https://github.com/olpa/ailets/tree/master/pylib-v1/ailets/models/gpt4o)
+- [standard library actors](https://github.com/olpa/ailets/tree/master/pylib-v1/ailets/stdlib)
+- [documentation](https://github.com/olpa/ailets/tree/master/docs)
 
 
 ## High uncertainty
