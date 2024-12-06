@@ -3,9 +3,19 @@
 - ~~Have a Python-based command-line tool~~
 - ~~Support openai models in the command-line tool~~
 - ~~Rewrite Python actors to the streaming interface~~
-- Write an orchestrator for streaming actors
+- ~~Write an orchestrator for streaming actors~~
+- Activate streaming in gpt
+- Write a sample WebAssembly actor
+- Try realtime api from openai, with WebSockets
 - Rewrite the actors in rust/WebAssembly
 - Rewrite the orchestrator in rust/WebAssembly
+
+For the first version:
+
+- Support of openai gpt, claude and local llama
+- Native command-line (Linux, Mac, Windows)
+- Python native and WebAssembly
+
 
 ## Next steps
 
