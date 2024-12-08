@@ -4,7 +4,7 @@
 - ~~Support openai models in the command-line tool~~
 - ~~Rewrite Python actors to the streaming interface~~
 - ~~Write an orchestrator for streaming actors~~
-- Activate streaming in gpt
+- ~~Activate streaming in gpt~~
 - Write a sample WebAssembly actor
 - Try realtime api from openai, with WebSockets
 - Rewrite the actors in rust/WebAssembly
